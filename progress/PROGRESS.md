@@ -1,4 +1,8 @@
-12/09
+# Progress
+
+## 12/09
+
+### Done
 - Setup project
 - Setup VSCode as external IDE
 - Setup version control
@@ -12,7 +16,7 @@
 - Added rudimentary movement
 - Added global quality of life script for exiting debug game menu via ESC
 
-TODO/FIX:
+### TODO/FIX:
 - Water needs to have a collider too
 - Add some simple music
 - Figure out what to actually build, maybe something with fishing

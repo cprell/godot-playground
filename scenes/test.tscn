@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://bssxllf46n7fg" path="res://assets/tilesets/sand_tileset.png" id="3_iyx0m"]
 [ext_resource type="Texture2D" uid="uid://vge8rxiupekf" path="res://assets/tilesets/props_tileset.png" id="4_74lek"]
 [ext_resource type="PackedScene" uid="uid://cupo7opmhxic8" path="res://scenes/player.tscn" id="5_j5jx5"]
+[ext_resource type="AudioStream" uid="uid://b2weqsv0y06ik" path="res://assets/music/placeholder_theme.mp3" id="6_lpvoh"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_74lek"]
 texture = ExtResource("3_iyx0m")
@@ -261,3 +262,9 @@ tile_set = SubResource("TileSet_a3x6b")
 
 [node name="Player" parent="." unique_id=1259779544 instance=ExtResource("5_j5jx5")]
 position = Vector2(467, 293)
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=3907550]
+stream = ExtResource("6_lpvoh")
+volume_db = -6.0
+autoplay = true
+parameters/looping = true

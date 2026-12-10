@@ -1,6 +1,6 @@
 # Progress
 
-## 12/09
+## 09.12.2026
 
 ### Done
 - Setup project
@@ -17,6 +17,16 @@
 - Added global quality of life script for exiting debug game menu via ESC
 
 ### TODO/FIX:
-- Water needs to have a collider too
-- Add some simple music
+- Water needs to have a collider too 
+- Add some simple music ✔️
 - Figure out what to actually build, maybe something with fishing
+
+## 10.12.2026
+
+
+### Done
+- Added simple music
+
+### TODO/FIX/PLANS:
+- Add another location (maybe indoors?) where the other music plays. Try a transition
+- Also try to make it dynamic, so only one track is used. Can I use EQs with the Godot audio engine?

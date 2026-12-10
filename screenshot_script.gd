@@ -3,7 +3,8 @@ extends Node
 
 func _input(_event):
 	if Input.is_action_pressed("take_screenshot"):
-		take_screenshot()
+		if !OS.has_feature("web"):
+			take_screenshot()
 
 
 func take_screenshot():

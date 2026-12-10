@@ -30,10 +30,10 @@
 - Added simple music
 - Implemented global screenshot script
 - Auto-deployment to Github Pages
+- Fix looped music on web, kinda
 
 ### TODO/FIX/PLANS:
-- Make Escape key work only when starting it locally
-- Fix Looped Music on Web
+- Make Escape key work only when starting it locally ✔️
 - Volume Slider 
 - Pause Menu
 - Add another location (maybe indoors?) where the other music plays. Try a transition

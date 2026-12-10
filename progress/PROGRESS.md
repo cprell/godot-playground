@@ -29,7 +29,12 @@
 ### Done
 - Added simple music
 - Implemented global screenshot script
+- Auto-deployment to Github Pages
 
 ### TODO/FIX/PLANS:
+- Make Escape key work only when starting it locally
+- Fix Looped Music on Web
+- Volume Slider 
+- Pause Menu
 - Add another location (maybe indoors?) where the other music plays. Try a transition
 - Also try to make it dynamic, so only one track is used. Can I use EQs with the Godot audio engine?

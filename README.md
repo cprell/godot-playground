@@ -1,9 +1,14 @@
 # godot-playground
+
+Check out the current build on [Github Pages](https://cprell.github.io/godot-playground/) with help from https://github.com/abarichello/godot-ci
+
 Playground for getting started with Godot. This will probably not turn into a game, but rather be a starting point for figuring out this whole Godot thing.
 
 No Code generation to keep my mind sharp.
 
 Everything (code, art, music, sounds, ...) is written/created by me unless specified.
+
+
 
 # Progress
 See [here](progress/PROGRESS.md). 

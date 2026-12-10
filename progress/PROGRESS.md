@@ -28,6 +28,7 @@
 
 ### Done
 - Added simple music
+- Implemented global screenshot script
 
 ### TODO/FIX/PLANS:
 - Add another location (maybe indoors?) where the other music plays. Try a transition

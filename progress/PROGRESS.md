@@ -21,6 +21,8 @@
 - Add some simple music ✔️
 - Figure out what to actually build, maybe something with fishing
 
+![image](day001.png)
+
 ## 10.12.2026
 
 

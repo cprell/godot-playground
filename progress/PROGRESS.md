@@ -19,7 +19,7 @@
 ### TODO/FIX:
 - ~~Water needs to have a collider too~~ 
 - Add some simple music ✔️
-- Figure out what to actually build, maybe something with fishing
+- Figure out what to actually build, maybe something with fishing ✔️
 
 ![image](day001.png)
 
@@ -34,11 +34,19 @@
 - ESC/Screenshot is deactivated on web deployment
 
 ### TODO/FIX/PLANS:
-- Re-Do Tileset correctly, add correct collision to Sand tiles
+- ~~Re-Do Tileset correctly, add correct collision to Sand tiles~~
 - Make Escape key work only when starting it locally ✔️
-- Volume Slider 
+- ~~Volume Slider~~
 - Pause Menu
 - Add another location (maybe indoors?) where the other music plays. Try a transition
 - Also try to make it dynamic, so only one track is used. Can I use EQs with the Godot audio engine?
 
 ![image](day002.png)
+
+## 13.12.2026
+
+### Done
+- Revert tilemap change for now ✔️
+### TODO/FIX/PLANS
+- Add another tileset, which will not be rendered but handles collision. Better than letting sand tiles handle collision, which would make them unusable in combination with grass tiles etc.
+- Set volume simply in a simple GUI element for now

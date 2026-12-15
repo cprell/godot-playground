@@ -58,11 +58,12 @@
 - Learned a bit about shaders and implemented one in the test scene
 - took a simple CRT shader from godotshaders.com 
 - Implemented pause (Ctrl+O)
+- Implemented pause window
+- added stupid unpause :D
 
 ### TODO/PLANS
-- Implement some of the (hopefully) smaller stuff mentioned above (pause, volume, ...)
-- Pause Menu opened by pressing Ctrl+O 
-- Make music play in pause menu too
+- Implement some of the (hopefully) smaller stuff mentioned above (pause, volume, ...) ✔️
+- Pause Menu opened by pressing Ctrl+O ✔️
 - Add volume settings to pause menu
 - Enable music slowdown for 5 seconds after inputting a correct sequence (maybe something like left, left, left, left, right, right, right, right)
 

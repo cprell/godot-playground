@@ -19,7 +19,7 @@ config/icon="res://icon.svg"
 
 DebugEscScript="*uid://bfsppee5abg1m"
 ScreenshotScript="*uid://dr1vcv2ukmlp1"
-PauseGameScript="*uid://dfumk5a4xuoy"
+PauseMenu="*uid://crghw6ubn0bhf"
 
 [display]
 
@@ -27,6 +27,10 @@ window/size/viewport_width=1024
 window/size/viewport_height=576
 window/stretch/mode="viewport"
 window/stretch/scale_mode="integer"
+
+[global_group]
+
+no_pause="No pause menu available (e.g main menu)"
 
 [input]
 

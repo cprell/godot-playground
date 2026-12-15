@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="godot-playground"
-run/main_scene="uid://bw262ylaaks4m"
+run/main_scene="uid://op2vo2omng3j"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 

@@ -21,7 +21,7 @@
 - Add some simple music ✔️
 - Figure out what to actually build, maybe something with fishing ✔️
 
-![image](day001.png)
+![image](001.png)
 
 ## 10.12.2026
 
@@ -38,15 +38,27 @@
 - Make Escape key work only when starting it locally ✔️
 - ~~Volume Slider~~
 - Pause Menu
-- Add another location (maybe indoors?) where the other music plays. Try a transition
-- Also try to make it dynamic, so only one track is used. Can I use EQs with the Godot audio engine?
+- ~~Add another location (maybe indoors?) where the other music plays. Try a transition~~
+- ~~Also try to make it dynamic, so only one track is used. Can I use EQs with the Godot audio engine? (for now not needed)~~
 
-![image](day002.png)
+![image](002.png)
 
 ## 13.12.2026
 
 ### Done
 - Revert tilemap change for now ✔️
+
 ### TODO/FIX/PLANS
 - Add another tileset, which will not be rendered but handles collision. Better than letting sand tiles handle collision, which would make them unusable in combination with grass tiles etc.
 - Set volume simply in a simple GUI element for now
+
+## 15.12.2026
+
+### Done
+- Learned a bit about shaders and implemented one in the test scene
+- took a simple CRT shader from godotshaders.com 
+
+### TODO/PLANS
+- Implement some of the (hopefully) smaller stuff mentioned above (pause, volume, ...)
+
+![image](003.png)

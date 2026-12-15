@@ -37,7 +37,7 @@
 - ~~Re-Do Tileset correctly, add correct collision to Sand tiles~~
 - Make Escape key work only when starting it locally ✔️
 - ~~Volume Slider~~
-- Pause Menu
+- ~~Pause Menu~~ 
 - ~~Add another location (maybe indoors?) where the other music plays. Try a transition~~
 - ~~Also try to make it dynamic, so only one track is used. Can I use EQs with the Godot audio engine? (for now not needed)~~
 
@@ -50,15 +50,20 @@
 
 ### TODO/FIX/PLANS
 - Add another tileset, which will not be rendered but handles collision. Better than letting sand tiles handle collision, which would make them unusable in combination with grass tiles etc.
-- Set volume simply in a simple GUI element for now
+- ~~Set volume simply in a simple GUI element for now~~
 
 ## 15.12.2026
 
 ### Done
 - Learned a bit about shaders and implemented one in the test scene
 - took a simple CRT shader from godotshaders.com 
+- Implemented pause (Ctrl+O)
 
 ### TODO/PLANS
 - Implement some of the (hopefully) smaller stuff mentioned above (pause, volume, ...)
+- Pause Menu opened by pressing Ctrl+O 
+- Make music play in pause menu too
+- Add volume settings to pause menu
+- Enable music slowdown for 5 seconds after inputting a correct sequence (maybe something like left, left, left, left, right, right, right, right)
 
 ![image](003.png)

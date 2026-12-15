@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://crghw6ubn0bhf"]
+
+[ext_resource type="Script" uid="uid://di7otn8yopv5h" path="res://scenes/pause_menu.gd" id="1_n87rw"]
+
+[node name="PauseMenu" type="Control" unique_id=1302770097 node_paths=PackedStringArray("canvas_layer", "horizontal_slider")]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_n87rw")
+canvas_layer = NodePath("CanvasLayer")
+horizontal_slider = NodePath("CanvasLayer/HSlider")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=96160531]
+layer = 50
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=723225518]
+offset_right = 1024.0
+offset_bottom = 576.0
+color = Color(0.024075212, 0.14491284, 0, 1)
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=1987901689]
+offset_right = 1023.0
+offset_bottom = 572.0
+theme_override_font_sizes/font_size = 164
+text = "~ Paused ~"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HSlider" type="HSlider" parent="CanvasLayer" unique_id=1891656235]
+offset_left = 94.0
+offset_top = 432.0
+offset_right = 932.0
+offset_bottom = 448.0

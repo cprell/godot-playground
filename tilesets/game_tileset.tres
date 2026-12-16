@@ -1,7 +1,6 @@
 [gd_resource type="TileSet" format=3 uid="uid://us7xu6sfk6d0"]
 
 [ext_resource type="Texture2D" uid="uid://jdtrldu3c0k5" path="res://assets/tilesets/water_tileset.png" id="1_ljy4i"]
-[ext_resource type="Texture2D" uid="uid://dsh5841qteph3" path="res://assets/sprites/collision_sprite.png" id="2_y2rbu"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_y2rbu"]
 texture = ExtResource("1_ljy4i")
@@ -15,12 +14,6 @@ texture_region_size = Vector2i(32, 32)
 0:0/animation_frame_5/duration = 1.0
 0:0/0 = 0
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1nudc"]
-texture = ExtResource("2_y2rbu")
-texture_region_size = Vector2i(32, 32)
-0:0/0 = 0
-
 [resource]
 tile_size = Vector2i(32, 32)
 sources/0 = SubResource("TileSetAtlasSource_y2rbu")
-sources/1 = SubResource("TileSetAtlasSource_1nudc")

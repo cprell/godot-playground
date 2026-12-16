@@ -1,37 +1,44 @@
 extends Node2D
 
-@export var area: Node2D
+@export_file("*.tscn") var start_area: String
+@export var current_area: Node2D
 @export var player: Player
-@export var sub_viewport: SubViewport
 
 var _changing: bool
+
+func _input(_event: InputEvent):
+	if Input.is_action_pressed("reset_to_start"):
+		reset_game()
+
+
+func reset_game():
+	call_deferred("change_area", start_area, "Spawn")
+
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	GlobalEvents.area_change.connect(_on_area_change)
+	change_area(start_area, "Spawn")
+
+
+func load_area(path: String) -> Node:
+	for child in current_area.get_children():
+		child.free()
+	var area: Node = load(path).instantiate()
+	current_area.add_child(area)
+	return area
 	
 
-func _on_area_change(path: String):
+func _on_area_change(path: String, spawn_name: String):
 	if _changing:
 		return
 	_changing = true
-	call_deferred("change_area", path)
+	call_deferred("change_area", path, spawn_name)
 
 
-func change_area(path: String):
-	# remove current scene
-	# TODO: adjust when current_scene
-	# for child_scene in current_area.get_children():
-	# 	child_scene.queue_free()
-	area.queue_free()
-
-	# load new scene
-	# TODO: as of now, it's the same scene
-	area = load(path).instantiate()
-	# TODO: teleport to a spawnpoint. (create Marker2D, name it, pass the name as argument in this function and search for it in the new instantiated area)
-	player.teleport_to(Vector2(400.0, 700.0))
-
-	sub_viewport.add_child(area)
-	sub_viewport.move_child(area, 0)
+func change_area(path: String, spawn_name: String):
+	var area := load_area(path)
+	var spawn := area.get_node_or_null(spawn_name) as Node2D
+	player.teleport_to(spawn.position)
 	await get_tree().create_timer(0.3).timeout
 	_changing = false

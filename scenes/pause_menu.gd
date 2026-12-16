@@ -2,10 +2,20 @@ extends Control
 
 @export var canvas_layer: CanvasLayer
 @export var horizontal_slider: HSlider
+@export var volume_slider: VSlider
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	canvas_layer.hide()
+
+	var music_bus_index := AudioServer.get_bus_index("Music")
+	volume_slider.value = db_to_linear(AudioServer.get_bus_volume_db(music_bus_index))
+	# connect to signal via code
+	volume_slider.value_changed.connect(_on_v_slider_value_changed)
+
+func _on_v_slider_value_changed(value: float) -> void:
+	var music_bus_index := AudioServer.get_bus_index("Music")
+	AudioServer.set_bus_volume_db(music_bus_index, linear_to_db(value))
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.

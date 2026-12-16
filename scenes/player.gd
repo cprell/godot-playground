@@ -1,6 +1,6 @@
 extends Node2D
 
-@export var speed: int = 300
+@export var speed: int = 200
 @export var player_body: CharacterBody2D
 
 

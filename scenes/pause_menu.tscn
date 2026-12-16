@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://di7otn8yopv5h" path="res://scenes/pause_menu.gd" id="1_n87rw"]
 
-[node name="PauseMenu" type="Control" unique_id=1302770097 node_paths=PackedStringArray("canvas_layer", "horizontal_slider")]
+[node name="PauseMenu" type="Control" unique_id=1302770097 node_paths=PackedStringArray("canvas_layer", "horizontal_slider", "volume_slider")]
 process_mode = 3
 layout_mode = 3
 anchors_preset = 15
@@ -13,6 +13,7 @@ grow_vertical = 2
 script = ExtResource("1_n87rw")
 canvas_layer = NodePath("CanvasLayer")
 horizontal_slider = NodePath("CanvasLayer/HSlider")
+volume_slider = NodePath("CanvasLayer/VolumeSlider")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=96160531]
 layer = 50
@@ -35,3 +36,22 @@ offset_left = 94.0
 offset_top = 432.0
 offset_right = 932.0
 offset_bottom = 448.0
+
+[node name="VolumeSlider" type="VSlider" parent="CanvasLayer" unique_id=130982606]
+offset_left = 93.0
+offset_top = 44.0
+offset_right = 109.0
+offset_bottom = 196.0
+max_value = 1.0
+step = 0.01
+
+[node name="Label" type="Label" parent="CanvasLayer/VolumeSlider" unique_id=654005718]
+layout_mode = 0
+offset_left = -293.0
+offset_top = -225.0
+offset_right = 730.0
+offset_bottom = 347.0
+theme_override_font_sizes/font_size = 55
+text = "Volume Music"
+horizontal_alignment = 1
+vertical_alignment = 1

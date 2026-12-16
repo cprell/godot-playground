@@ -4,7 +4,7 @@ Check out the current build on [Github Pages](https://cprell.github.io/godot-pla
 
 Playground for getting started with Godot. This will probably not turn into a game, but rather be a starting point for figuring out this whole Godot thing.
 
-No Code generation to keep my mind sharp. 
+No Code generation / Agent mode etc. to keep my mind sharp. I occasionally ask Claude stuff to learn.
 
 Everything (code, art, music, sounds, ...) is written/created by me unless specified.
 

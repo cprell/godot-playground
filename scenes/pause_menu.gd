@@ -38,12 +38,10 @@ func _input(_event):
 
 
 func pause_game():
-	print("Game paused")
 	get_tree().paused = true
 	canvas_layer.visible = true
 
 
 func unpause_game():
-	print("Game unpaused")
 	get_tree().paused = false
 	canvas_layer.visible = false

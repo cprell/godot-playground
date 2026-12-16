@@ -15,11 +15,16 @@ run/main_scene="uid://op2vo2omng3j"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 
+[audio]
+
+buses/default_bus_layout="uid://ctods5w8cdk78"
+
 [autoload]
 
 DebugEscScript="*uid://bfsppee5abg1m"
 ScreenshotScript="*uid://dr1vcv2ukmlp1"
 PauseMenu="*uid://crghw6ubn0bhf"
+GlobalEvents="*uid://b46sk66qa733t"
 
 [display]
 
@@ -31,6 +36,7 @@ window/stretch/scale_mode="integer"
 [global_group]
 
 no_pause="No pause menu available (e.g main menu)"
+player="Group for player"
 
 [input]
 

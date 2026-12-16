@@ -1,7 +1,9 @@
 [gd_scene format=3 uid="uid://op2vo2omng3j"]
 
 [ext_resource type="Shader" uid="uid://ccj7ofj0gdunu" path="res://shaders/crt.gdshader" id="1_0wfyh"]
-[ext_resource type="PackedScene" uid="uid://bw262ylaaks4m" path="res://scenes/test.tscn" id="1_o5qli"]
+[ext_resource type="Script" uid="uid://uvkfhbmo0dvt" path="res://scenes/main.gd" id="1_sugp2"]
+[ext_resource type="PackedScene" uid="uid://cupo7opmhxic8" path="res://scenes/player.tscn" id="4_jyhfs"]
+[ext_resource type="AudioStream" uid="uid://b2weqsv0y06ik" path="res://assets/music/placeholder_theme.mp3" id="5_tbgi4"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_o5qli"]
 shader = ExtResource("1_0wfyh")
@@ -10,7 +12,11 @@ shader_parameter/scanline_count = 180.0
 shader_parameter/vignette = 0.614000029165
 shader_parameter/brightness = 1.15
 
-[node name="Main" type="Node2D" unique_id=1062011593]
+[node name="Main" type="Node2D" unique_id=1062011593 node_paths=PackedStringArray("current_area", "player")]
+script = ExtResource("1_sugp2")
+start_area = "uid://bw262ylaaks4m"
+current_area = NodePath("SubViewportContainer/SubViewport/CurrentArea")
+player = NodePath("SubViewportContainer/SubViewport/Player")
 
 [node name="SubViewportContainer" type="SubViewportContainer" parent="." unique_id=816808966]
 material = SubResource("ShaderMaterial_o5qli")
@@ -22,4 +28,15 @@ handle_input_locally = false
 size = Vector2i(1024, 576)
 render_target_update_mode = 4
 
-[node name="Test" parent="SubViewportContainer/SubViewport" unique_id=945099002 instance=ExtResource("1_o5qli")]
+[node name="CurrentArea" type="Node2D" parent="SubViewportContainer/SubViewport" unique_id=737322366]
+
+[node name="Player" parent="SubViewportContainer/SubViewport" unique_id=1259779544 instance=ExtResource("4_jyhfs")]
+position = Vector2(465, 918)
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=1741015603]
+process_mode = 3
+stream = ExtResource("5_tbgi4")
+volume_db = -6.0
+autoplay = true
+bus = &"Music"
+parameters/looping = true

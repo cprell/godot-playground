@@ -1,7 +1,7 @@
-extends Node2D
+class_name Player
+extends CharacterBody2D
 
 @export var speed: int = 200
-@export var player_body: CharacterBody2D
 
 
 # Called when the node enters the scene tree for the first time.
@@ -16,5 +16,10 @@ func _process(_delta: float) -> void:
 
 func _physics_process(_delta: float) -> void:
 	var direction: Vector2 = Input.get_vector("move_left", "move_right", "move_up", "move_down")
-	player_body.velocity = direction * speed
-	player_body.move_and_slide()
+	velocity = direction * speed
+	move_and_slide()
+
+
+func teleport_to(_position: Vector2):
+	global_position = _position
+	velocity = Vector2.ZERO

@@ -64,7 +64,7 @@
 ### TODO/PLANS
 - Implement some of the (hopefully) smaller stuff mentioned above (pause, volume, ...) ✔️
 - Pause Menu opened by pressing Ctrl+O ✔️
-- Add volume settings to pause menu
+- Add volume settings to pause menu ✔️
 - ~~Enable music slowdown for 5 seconds after inputting a correct sequence (maybe something like left, left, left, left, right, right, right, right)~~
 
 ![image](003.png)
@@ -75,3 +75,12 @@
 - Added a simple tileset that is just used for water collision
 - Adjusted test scene
 - Added Camera2D to follow player around
+- Added second scene
+- Added teleport functionality 
+- Added an extremly obvious hidden secret
+- Added restart button (gotta find the secret first)
+- Refactored player
+- Refactored main scene, how we load scenes etc.
+- Added lousy volume slider for music, music now plays in pause menu
+
+![image](004.png)

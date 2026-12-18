@@ -19,7 +19,7 @@ func _on_v_slider_value_changed(value: float) -> void:
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	if horizontal_slider.value == 100.0:
 		horizontal_slider.value = 0.0
 		unpause_game()

@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://uvkfhbmo0dvt" path="res://scenes/main.gd" id="1_sugp2"]
 [ext_resource type="PackedScene" uid="uid://cupo7opmhxic8" path="res://scenes/player.tscn" id="4_jyhfs"]
 [ext_resource type="AudioStream" uid="uid://b2weqsv0y06ik" path="res://assets/music/placeholder_theme.mp3" id="5_tbgi4"]
+[ext_resource type="PackedScene" uid="uid://cuo2xf4xh5m81" path="res://scenes/text_box.tscn" id="5_tefeu"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_o5qli"]
 shader = ExtResource("1_0wfyh")
@@ -54,3 +55,8 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 color = Color(0, 0, 0, 1)
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=1348515293]
+layer = 5
+
+[node name="TextBox" parent="CanvasLayer2" unique_id=1107252304 instance=ExtResource("5_tefeu")]

@@ -91,8 +91,10 @@
 - Added fade to black tween
 
 ### TODO/PLANS
-- Implement a "use" button
+- Implement a "use" button ✔️
 - Create sign sprite ✔️
-- Press "use" on a sign (first: print something)
-- make a GUI textbox
-- Press "use" on sign to see textbox 
+- Press "use" on a sign (first: print something) ✔️
+- make a GUI textbox ✔️
+- Press "use" on sign to see textbox ✔️
+
+![image](005.png)

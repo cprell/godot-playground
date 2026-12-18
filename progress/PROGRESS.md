@@ -84,3 +84,8 @@
 - Added lousy volume slider for music, music now plays in pause menu
 
 ![image](004.png)
+
+## 18.12.2026
+
+### Done
+- Added fade to black tween

@@ -12,11 +12,12 @@ shader_parameter/scanline_count = 180.0
 shader_parameter/vignette = 0.614000029165
 shader_parameter/brightness = 1.15
 
-[node name="Main" type="Node2D" unique_id=1062011593 node_paths=PackedStringArray("current_area", "player")]
+[node name="Main" type="Node2D" unique_id=1062011593 node_paths=PackedStringArray("current_area", "player", "fade")]
 script = ExtResource("1_sugp2")
 start_area = "uid://bw262ylaaks4m"
 current_area = NodePath("SubViewportContainer/SubViewport/CurrentArea")
 player = NodePath("SubViewportContainer/SubViewport/Player")
+fade = NodePath("CanvasLayer/ColorRect")
 
 [node name="SubViewportContainer" type="SubViewportContainer" parent="." unique_id=816808966]
 material = SubResource("ShaderMaterial_o5qli")
@@ -40,3 +41,16 @@ volume_db = -6.0
 autoplay = true
 bus = &"Music"
 parameters/looping = true
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=479350028]
+layer = 10
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=2089246803]
+modulate = Color(1, 1, 1, 0)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)

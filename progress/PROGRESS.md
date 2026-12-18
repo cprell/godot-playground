@@ -84,3 +84,17 @@
 - Added lousy volume slider for music, music now plays in pause menu
 
 ![image](004.png)
+
+## 18.12.2026
+
+### Done
+- Added fade to black tween
+
+### TODO/PLANS
+- Implement a "use" button ✔️
+- Create sign sprite ✔️
+- Press "use" on a sign (first: print something) ✔️
+- make a GUI textbox ✔️
+- Press "use" on sign to see textbox ✔️
+
+![image](005.png)

@@ -19,18 +19,17 @@ func _on_v_slider_value_changed(value: float) -> void:
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	if horizontal_slider.value == 100.0:
 		horizontal_slider.value = 0.0
 		unpause_game()
 
-# _unhandled_input also possible. is called after _input, but in case of CTRL+O it does not matter.
-func _input(_event):
+func _unhandled_input(_event: InputEvent):
 	var scene: Node = get_tree().current_scene
 	if scene.is_in_group("no_pause"):
 		return
 
-	if Input.is_action_pressed("pause_game"):
+	if _event.is_action_pressed("pause_game"):
 		if get_tree().paused == false:
 			pause_game()
 		else:

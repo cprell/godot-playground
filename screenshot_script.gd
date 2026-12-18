@@ -1,8 +1,12 @@
 extends Node
 
 
+func _ready():
+	process_mode = Node.PROCESS_MODE_ALWAYS
+
+
 func _input(_event):
-	if Input.is_action_pressed("take_screenshot"):
+	if _event.is_action_pressed("take_screenshot"):
 		if !OS.has_feature("web"):
 			take_screenshot()
 

@@ -32,5 +32,14 @@ Done with aseprite - aseprite files are in src folder. These files are exported 
     <td align="center"><img src="px014.png"></td>
     <td align="center"><img src="px015.png"></td>
     <td align="center"><img src="px016.png"></td>
-</tr>
+  </tr>
+  <tr>
+    <td align="center" colspan="4"><img src="px017.png"></td>
+  </tr>
+    <tr>
+    <td align="center"><img src="px018.png"></td>
+    <td align="center"><img src="px019.png"></td>
+    <td align="center"><img src="px020.png"></td>
+    <td align="center"><img src="px021.png"></td>
+  </tr>
 </table>

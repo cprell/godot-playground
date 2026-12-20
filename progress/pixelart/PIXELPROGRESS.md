@@ -6,6 +6,6 @@ Done with aseprite - aseprite files are in src folder. These files are exported 
 
 | | | | |
 |:-:|:-:|:-:|:-:|
-| ![](px001.png) | ![](px002.png) | ![](px003.png) | ![](px001.png) |
+| ![](px001.png) | ![](px002.png) | ![](px003.png) | ![](px004.gif) |
 | ![](px001.png) | ![](px001.png) | ![](px001.png) | ![](px001.png) |
  

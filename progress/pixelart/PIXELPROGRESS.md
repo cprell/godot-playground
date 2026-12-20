@@ -2,10 +2,23 @@
 
 All of my "art" in chronological order. This file will document my learning journey.
 
-Done with aseprite - aseprite files are in src folder. These files are exported at 1000% size.
+Done with aseprite - aseprite files are in src folder. These files are exported at bigger size (e.g. 16x16 -> 1000% export size) so that the art stays crisp
 
-| | | | |
-|:-:|:-:|:-:|:-:|
-| ![](px001.png) | ![](px002.png) | ![](px003.png) | ![](px004.gif) |
-| ![](px001.png) | ![](px001.png) | ![](px001.png) | ![](px001.png) |
- 
+<table>
+  <tr>
+    <td align="center"><img src="px001.png"></td>
+    <td align="center"><img src="px002.png"></td>
+    <td align="center"><img src="px003.png"></td>
+    <td align="center"><img src="px004.gif"></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="4"><img src="px004.png"></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="px001.png"></td>
+    <td align="center"><img src="px001.png"></td>
+    <td align="center"><img src="px001.png"></td>
+    <td align="center"><img src="px001.png"></td>
+  </tr>
+</table>
+ fja das

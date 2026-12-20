@@ -10,7 +10,11 @@ Everything (code, art, music, sounds, ...) is written/created by me unless speci
 
 
 
-# Progress
+# Progress 
 See [here](progress/PROGRESS.md). 
+
+
+# Learning Pixelart
+See all pixelart excercises [here](progress/pixelart/PIXELPROGRESS.md). I'm a total beginner and have no skill/talent/previous experience in other art forms, so it's going to be a bit messy. :)
 
 I'm trying to update this every day that I work on this repository. I think it'll be fun to see the progress. :)

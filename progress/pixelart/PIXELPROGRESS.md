@@ -20,4 +20,10 @@ Done with aseprite - aseprite files are in src folder. These files are exported 
     <td align="center"><img src="px007.png"></td>
     <td align="center"><img src="px008.png"></td>
   </tr>
+    <tr>
+    <td align="center"><img src="px009.png"></td>
+    <td align="center"><img src="px010.png"></td>
+    <td align="center"><img src="px011.png"></td>
+    <td align="center"><img src="px012.png"></td>
+  </tr>
 </table>

@@ -98,3 +98,8 @@
 - Press "use" on sign to see textbox ✔️
 
 ![image](005.png)
+
+## 20.12.2026
+
+### Done
+- Lots of pixelart practice, see [here](/progress/pixelart/PIXELPROGRESS.md)

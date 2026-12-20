@@ -9,7 +9,7 @@ No Code generation / Agent mode etc. to keep my mind sharp. I occasionally ask C
 Everything (code, art, music, sounds, ...) is written/created by me unless specified.
 
 # Learning Pixelart
-See all pixelart excercises [here](progress/pixelart/PIXELPROGRESS.md). I'm a total beginner and have no skill/talent/previous experience in other art forms, so it's going to be a bit messy. :)
+See all pixelart excercises [here](progress/pixelart/PIXELPROGRESS.md). I'm a total beginner and have no real previous experience or knowledge in other art forms, so it's going to be a bit messy. :)
 
 # Progress 
 See [here](progress/PROGRESS.md). 

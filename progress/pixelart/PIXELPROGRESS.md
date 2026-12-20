@@ -15,10 +15,9 @@ Done with aseprite - aseprite files are in src folder. These files are exported 
     <td align="center" colspan="4"><img src="px004.png"></td>
   </tr>
   <tr>
-    <td align="center"><img src="px001.png"></td>
-    <td align="center"><img src="px001.png"></td>
-    <td align="center"><img src="px001.png"></td>
-    <td align="center"><img src="px001.png"></td>
+    <td align="center"><img src="px005.png"></td>
+    <td align="center"><img src="px006.png"></td>
+    <td align="center"><img src="px007.png"></td>
+    <td align="center"><img src="px008.png"></td>
   </tr>
 </table>
- fja das

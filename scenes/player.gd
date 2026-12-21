@@ -1,7 +1,7 @@
 class_name Player
 extends CharacterBody2D
 
-@export var speed: int = 200
+@export var speed: int = 150
 @export var interact_area: Area2D
 
 

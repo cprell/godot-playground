@@ -4,18 +4,18 @@
 [ext_resource type="Script" uid="uid://cgvdrhbq1kk4e" path="res://scenes/player.gd" id="1_g2els"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_g2els"]
-radius = 7.0
-height = 16.0
+radius = 5.0
+height = 10.0
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4hwu2"]
-size = Vector2(16, 21)
+size = Vector2(16, 13)
 
 [node name="Player" type="CharacterBody2D" unique_id=546370837 node_paths=PackedStringArray("interact_area") groups=["player"]]
 script = ExtResource("1_g2els")
 interact_area = NodePath("InteractArea")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=477834965]
-position = Vector2(0, 5)
+position = Vector2(0, 2)
 shape = SubResource("CapsuleShape2D_g2els")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=793123063]
@@ -26,5 +26,5 @@ texture = ExtResource("1_3vyb7")
 [node name="InteractArea" type="Area2D" parent="." unique_id=1961609434]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="InteractArea" unique_id=402196156]
-position = Vector2(0, 5.5)
+position = Vector2(0, 1.5)
 shape = SubResource("RectangleShape2D_4hwu2")

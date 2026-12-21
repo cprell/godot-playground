@@ -98,3 +98,20 @@
 - Press "use" on sign to see textbox ✔️
 
 ![image](005.png)
+
+## 20.12.2026
+
+### Done
+- Lots of pixelart practice, see [here](/progress/pixelart/PIXELPROGRESS.md)
+
+## 21.12.2026
+
+### Done
+- Changed tileset to 16x16 (not the secret area)
+- I learned that I should somehow save my tileset configuration so that I can reuse it without having to import it in every scene (save as individual tile sets for maximum flexibility without having to set them up one by one)
+
+### Plans
+- Try implementing a sound effect (secret area maybe)
+- Try implementing dynamic audio (when teleporting to area the song becomes muffled e.g)
+
+![image](006.png)

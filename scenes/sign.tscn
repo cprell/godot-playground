@@ -4,10 +4,10 @@
 [ext_resource type="Texture2D" uid="uid://j2ocbkcirxnh" path="res://assets/sprites/sign.png" id="1_shbub"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4hwu2"]
-size = Vector2(30, 25)
+size = Vector2(10, 13)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0mwmh"]
-size = Vector2(20, 38)
+size = Vector2(18, 18)
 
 [node name="Sign" type="StaticBody2D" unique_id=2014569915 node_paths=PackedStringArray("interact_area")]
 script = ExtResource("1_kd50q")

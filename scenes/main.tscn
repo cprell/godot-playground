@@ -8,10 +8,10 @@
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_o5qli"]
 shader = ExtResource("1_0wfyh")
-shader_parameter/scanline_strength = 0.350000016625
-shader_parameter/scanline_count = 180.0
-shader_parameter/vignette = 0.614000029165
-shader_parameter/brightness = 1.15
+shader_parameter/scanline_strength = 0.0
+shader_parameter/scanline_count = 60.0
+shader_parameter/vignette = 0.6430000305425
+shader_parameter/brightness = 1.1050000287375
 
 [node name="Main" type="Node2D" unique_id=1062011593 node_paths=PackedStringArray("current_area", "player", "fade")]
 script = ExtResource("1_sugp2")
@@ -22,12 +22,16 @@ fade = NodePath("CanvasLayer/ColorRect")
 
 [node name="SubViewportContainer" type="SubViewportContainer" parent="." unique_id=816808966]
 material = SubResource("ShaderMaterial_o5qli")
-offset_right = 40.0
-offset_bottom = 40.0
+offset_right = 1024.0
+offset_bottom = 576.0
+stretch = true
+stretch_shrink = 2
 
 [node name="SubViewport" type="SubViewport" parent="SubViewportContainer" unique_id=1937782702]
 handle_input_locally = false
-size = Vector2i(1024, 576)
+snap_2d_transforms_to_pixel = true
+canvas_item_default_texture_filter = 0
+size = Vector2i(512, 288)
 render_target_update_mode = 4
 
 [node name="CurrentArea" type="Node2D" parent="SubViewportContainer/SubViewport" unique_id=737322366]
